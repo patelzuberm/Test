@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/key1" style="@style/KeyButton" android:text="1" />
+        <Button android:id="@+id/key2" style="@style/KeyButton" android:text="2" />
+        <Button android:id="@+id/key3" style="@style/KeyButton" android:text="3" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/key4" style="@style/KeyButton" android:text="4" />
+        <Button android:id="@+id/key5" style="@style/KeyButton" android:text="5" />
+        <Button android:id="@+id/key6" style="@style/KeyButton" android:text="6" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/key7" style="@style/KeyButton" android:text="7" />
+        <Button android:id="@+id/key8" style="@style/KeyButton" android:text="8" />
+        <Button android:id="@+id/key9" style="@style/KeyButton" android:text="9" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/keyRed"
+            style="@style/KeyButton"
+            android:backgroundTint="#D32F2F"
+            android:text="" />
+        <Button android:id="@+id/key0" style="@style/KeyButton" android:text="0" />
+        <Button
+            android:id="@+id/keyGreen"
+            style="@style/KeyButton"
+            android:backgroundTint="#388E3C"
+            android:text="" />
+    </LinearLayout>
+
+</LinearLayout>
